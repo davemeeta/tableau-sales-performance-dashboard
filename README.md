@@ -13,7 +13,7 @@ The dashboard helps identify:
 - Seasonal sales and profit trends
 
 ## Dashboard Preview
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Key Insights
 • Technology and Office Supplies have the highest profit margins (~17%).  
