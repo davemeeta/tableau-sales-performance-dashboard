@@ -1,7 +1,5 @@
-# tableau-sales-performance-dashboard
-Interactive Tableau dashboard analyzing sales, profit, product performance, and regional trends using the Superstore dataset.
-
 # Tableau Sales Performance Dashboard
+Interactive Tableau dashboard analyzing sales, profit, product performance, and regional trends using the Superstore dataset.
 
 ## Project Overview
 This project analyzes sales performance, profitability, customer segments, and product portfolio performance using the Superstore dataset.
